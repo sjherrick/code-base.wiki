@@ -4,4 +4,4 @@
 
 * Python
 * Javascript
-* Go
+* [Go](https://github.com/sjherrick/code-base/wiki/Go)
