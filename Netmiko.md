@@ -1,7 +1,7 @@
 # Netmiko
 
 ## Session Logger
-
+```
 import io
 router = {
         'device_type': 'cisco_ios',
@@ -14,3 +14,4 @@ router = {
         'session_log': io.BytesIO()
     }
 session_log = conn.session_log.getvalue().decode("utf-8")
+```
