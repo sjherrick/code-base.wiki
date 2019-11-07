@@ -1,4 +1,4 @@
-# Steve Herrick Code Base
+# Code Base
 
 ## Languages
 
