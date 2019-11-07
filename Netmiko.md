@@ -2,10 +2,10 @@
 ## Connect to Host
 ```
 host = {
-    device_type: 'cisco_ios',
-    ip: ip,
-    username: username,
-    password: password
+    'device_type': 'cisco_ios',
+    'ip': ip,
+    'username': username,
+    'password': password
 }
 conn = ConnectHandler(**host)
 ```
