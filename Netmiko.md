@@ -1,5 +1,14 @@
 # Netmiko
-
+## Connect to Host
+```
+host = {
+    device_type: 'cisco_ios',
+    ip: ip,
+    username: username,
+    password: password
+}
+conn = ConnectHandler(**host)
+```
 ## Session Logger
 ```
 import io
