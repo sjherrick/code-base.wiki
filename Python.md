@@ -9,3 +9,7 @@
 
 * [Netdev (asyncio)](https://github.com/sjherrick/code-base/wiki/Netdev)
 * [Netmiko](https://github.com/sjherrick/code-base/wiki/Netmiko)
+
+## Performance
+
+* [Timing](https://github.com/sjherrick/code-base/wiki/Python-Timing)
