@@ -1,6 +1,6 @@
 # Timing
 
-## Simple Timer
+## Simple Function Timer
 ```
 from timeit import default_timer as timer
 
