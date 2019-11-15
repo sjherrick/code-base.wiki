@@ -14,6 +14,7 @@
 
 * [Jinja2](https://github.com/sjherrick/code-base/wiki/Jinja2)
 
-## Performance
+## Time/Timing
 
+* [Datetime](https://github.com/sjherrick/code-base/Datetime)
 * [Timing](https://github.com/sjherrick/code-base/wiki/Python-Timing)
