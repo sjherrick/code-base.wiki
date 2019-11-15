@@ -10,6 +10,10 @@
 * [Netdev (asyncio)](https://github.com/sjherrick/code-base/wiki/Netdev)
 * [Netmiko](https://github.com/sjherrick/code-base/wiki/Netmiko)
 
+## Templating
+
+* [Jinja2](https://github.com/sjherrick/code-base/wiki/Jinja2)
+
 ## Performance
 
 * [Timing](https://github.com/sjherrick/code-base/wiki/Python-Timing)
