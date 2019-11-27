@@ -16,5 +16,5 @@
 
 ## Time/Timing
 
-* [Datetime](https://github.com/sjherrick/code-base/Datetime)
+* [Datetime](https://github.com/sjherrick/code-base/wiki/Datetime)
 * [Timing](https://github.com/sjherrick/code-base/wiki/Python-Timing)
