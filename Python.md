@@ -10,6 +10,10 @@
 * [Netdev (asyncio)](https://github.com/sjherrick/code-base/wiki/Netdev)
 * [Netmiko](https://github.com/sjherrick/code-base/wiki/Netmiko)
 
+## Logging
+
+* [Logging](https://github.com/sjherrick/code-base/wiki/Logging)
+
 ## Templating
 
 * [Jinja2](https://github.com/sjherrick/code-base/wiki/Jinja2)
