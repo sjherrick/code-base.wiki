@@ -1,5 +1,8 @@
 # Python Code Base
 
+## Boto3
+* [DynamoDB](https://github.com/sjherrick/code-base/wiki/DynamoDB-(Boto3))
+
 ## Web Modules
 
 * [Flask](https://github.com/sjherrick/code-base/wiki/Flask)
