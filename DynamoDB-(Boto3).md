@@ -1,0 +1,49 @@
+# DynamoDB Local
+
+## Create DynamoDB
+* Create local DynamoDB instance for dev environment
+* [Setting Up DynamoDB Local](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html)
+```
+java -D"java.library.path=./DynamoDBLocal_lib" -jar DynamoDBLocal.jar -port 7000
+```
+
+# Boto3 API
+
+## Initiate Resource
+* Use 'resource' object whenever possible
+* Use 'client' object when necessary. This a lower-level API
+```
+import boto3
+from boto3.dynamodb.conditions import Key
+
+dynamodb = boto3.resource('dynamodb', endpoint_url='http://localhost:7000')
+
+table = dynamodb.Table('table_name')
+```
+
+## Query
+* Must query by hash key
+```
+response = user_table.query(
+    KeyConditionExpression=Key('mall').eq('The Sono Collection')
+)
+
+for i in response['Items']:
+    print(i)
+```
+
+## Scan
+* Scans the whole table - inefficient but necessary for non-hash key queries
+```
+scan = table.scan()
+
+fe = Key('sort_key').begins_with('TEST#')
+response = user_table.scan(
+    FilterExpression=fe
+)
+
+items = []
+for i in response['Items']:
+    if i['key'] not in items:
+        items.append(i['key'])
+```
