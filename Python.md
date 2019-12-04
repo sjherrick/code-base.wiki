@@ -1,24 +1,20 @@
 # Python Code Base
 
-## Boto3
-* [DynamoDB](https://github.com/sjherrick/code-base/wiki/DynamoDB-(Boto3))
-
 ## Web Modules
-
 * [Flask](https://github.com/sjherrick/code-base/wiki/Flask)
 * [Requests](https://github.com/sjherrick/code-base/wiki/Requests)
 
 ## Network Modules
-
 * [Netdev (asyncio)](https://github.com/sjherrick/code-base/wiki/Netdev)
 * [Netmiko](https://github.com/sjherrick/code-base/wiki/Netmiko)
 
-## Logging
+## Boto3
+* [DynamoDB](https://github.com/sjherrick/code-base/wiki/DynamoDB-(Boto3))
 
+## Logging
 * [Logging](https://github.com/sjherrick/code-base/wiki/Logging)
 
 ## Templating
-
 * [Jinja2](https://github.com/sjherrick/code-base/wiki/Jinja2)
 
 ## Time/Timing
