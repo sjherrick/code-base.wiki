@@ -47,3 +47,35 @@ for i in response['Items']:
     if i['key'] not in items:
         items.append(i['key'])
 ```
+
+## Create
+* Example (Grid Malls)
+```
+table = dynamodb.create_table(
+    TableName='GridEquip',
+    KeySchema=[
+        {
+            'AttributeName': 'mall',
+            'KeyType': 'HASH'
+        },
+        {
+            'AttributeName': 'sortkey',
+            'KeyType': 'RANGE'
+        }
+    ],
+    AttributeDefinitions=[
+        {
+            'AttributeName': 'mall',
+            'AttributeType': 'S'
+        },
+        {
+            'AttributeName': 'sortkey',
+            'AttributeType': 'S'
+        }
+    ],
+    ProvisionedThroughput={
+        'ReadCapacityUnits': 10,
+        'WriteCapacityUnits': 10
+    }
+)
+```
