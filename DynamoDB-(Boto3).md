@@ -25,7 +25,7 @@ table = dynamodb.Table('table_name')
 ### Query
 * Must query by hash key
 ```
-response = user_table.query(
+response = table.query(
     KeyConditionExpression=Key('mall').eq('The Sono Collection')
 )
 
