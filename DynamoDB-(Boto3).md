@@ -21,7 +21,8 @@ dynamodb = boto3.resource('dynamodb', endpoint_url='http://localhost:7000')
 table = dynamodb.Table('table_name')
 ```
 
-## Query
+## Read
+### Query
 * Must query by hash key
 ```
 response = user_table.query(
@@ -32,7 +33,7 @@ for i in response['Items']:
     print(i)
 ```
 
-## Scan
+### Scan
 * Scans the whole table - inefficient but necessary for non-hash key queries
 ```
 scan = table.scan()
@@ -49,6 +50,8 @@ for i in response['Items']:
 ```
 
 ## Create
+
+### Create Table
 * Example (Grid Malls)
 ```
 table = dynamodb.create_table(
@@ -76,6 +79,15 @@ table = dynamodb.create_table(
     ProvisionedThroughput={
         'ReadCapacityUnits': 10,
         'WriteCapacityUnits': 10
+    }
+)
+```
+
+### Create Item
+```
+response = table.put_item(
+    Item={
+        stuff
     }
 )
 ```
