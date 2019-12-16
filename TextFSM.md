@@ -1,6 +1,15 @@
 # TextFSM
 https://github.com/google/textfsm/wiki
-## Example
+## Python
+```
+import textfsm
+
+template = open('template.textfsm')
+re_table = textfsm.TextFSM(template)
+fsm_results = re_table.ParseText(raw_text_data)
+```
+## Template
+### Example
 
 ```
 # Carry down the local end information so that it is present on each row item.
@@ -23,5 +32,5 @@ EOF
 ```
 * Output
 ```
-[['CISCO-TEST', 'ME-3400E-24TS-M', 'GigabitEthernet', '0/0/12', 'GigabitEthernet', '0/1', '192.168.0.1'], ['CISCO-TEST', 'ME-3400E-24TS-M', 'GigabitEthernet', '0/0/13', 'GigabitEthernet', '0/1', '192.168.0.2'],]
+[['CISCO-TEST', 'ME-3400E-24TS-M', 'GigabitEthernet', '0/0/12', 'GigabitEthernet', '0/1', '192.168.0.1'], ['CISCO-TEST', 'ME-3400E-24TS-M', 'GigabitEthernet', '0/0/13', 'GigabitEthernet', '0/1', '192.168.0.2']]
 ```
