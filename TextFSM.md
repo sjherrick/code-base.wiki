@@ -9,6 +9,10 @@ re_table = textfsm.TextFSM(template)
 fsm_results = re_table.ParseText(raw_text_data)
 ```
 ## Templates
+* Filldown- Carries the value over to subsequent entries if same field is blank
+```
+Value Filldown SWITCHNAME (\w+\.\w+) 
+```
 ### Example
 
 ```
