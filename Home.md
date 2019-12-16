@@ -8,6 +8,12 @@
 
 ## Systems
 * [AWS](https://github.com/sjherrick/code-base/wiki/AWS)
+* Linux
+
+
+
+## DevOps
+* [Git](https://github.com/sjherrick/code-base/wiki/Git)
 * [Kubernetes](https://github.com/sjherrick/code-base/wiki/Kubernetes)
 * [Helm](https://github.com/sjherrick/code-base/wiki/Helm)
 
