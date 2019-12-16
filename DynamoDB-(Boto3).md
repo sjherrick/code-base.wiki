@@ -48,6 +48,15 @@ for i in response['Items']:
     if i['key'] not in items:
         items.append(i['key'])
 ```
+### Expressions
+* FilterExpression
+```
+fe = Key('sortkey').begins_with('Test#Hello') & Attr('example').exists()
+```
+* ProjectionExpression - Choose which attributes are displayed (Done after the query, different from SELECT)
+```
+ProjectionExpression='attribute1, attribute2, attribute3'
+```
 
 ## Create
 
