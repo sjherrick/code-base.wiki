@@ -8,7 +8,7 @@ template = open('template.textfsm')
 re_table = textfsm.TextFSM(template)
 fsm_results = re_table.ParseText(raw_text_data)
 ```
-## Template
+## Templates
 ### Example
 
 ```
