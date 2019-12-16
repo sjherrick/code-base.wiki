@@ -20,7 +20,11 @@ dynamodb = boto3.resource('dynamodb', endpoint_url='http://localhost:7000')
 
 table = dynamodb.Table('table_name')
 ```
-
+* If profile is required:
+```
+session = boto3.Session(profile_name='profile')
+dynamodb = session.resource('dynamodb')
+```
 ## Read
 ### Query
 * Must query by hash key
