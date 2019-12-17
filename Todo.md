@@ -1,0 +1,8 @@
+# Todo
+
+## AWS/EKS
+* **TLS-terminated load balancer** https://medium.com/faun/aws-eks-and-tls-terminated-load-balancer-18c152536f33
+
+## Gitlab Runner for build/deploy automation
+* **Building images using Kaniko** https://docs.gitlab.com/ee/ci/docker/using_kaniko.html
+* **The Kubernetes Executor** https://docs.gitlab.com/runner/executors/kubernetes.html
