@@ -6,3 +6,4 @@
 ## Gitlab Runner for build/deploy automation
 * **Building images using Kaniko** https://docs.gitlab.com/ee/ci/docker/using_kaniko.html
 * **The Kubernetes Executor** https://docs.gitlab.com/runner/executors/kubernetes.html
+* **Connecting to EKS** https://docs.gitlab.com/ee/user/project/clusters/add_remove_clusters.html#configuring-and-connecting-the-eks-cluster
