@@ -10,3 +10,4 @@
 
 ## Read
 * **Micro-frontend Architecture in Action with six ways.** https://dev.to/phodal/micro-frontend-architecture-in-action-4n60
+* **A visual guide on troubleshooting Kubernetes deployments** https://learnk8s.io/troubleshooting-deployments
