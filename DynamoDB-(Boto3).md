@@ -41,7 +41,9 @@ for i in response['Items']:
 * Scans the whole table - inefficient but necessary for non-hash key queries
 ```
 scan = table.scan()
+```
 
+```
 fe = Key('sort_key').begins_with('TEST#')
 response = user_table.scan(
     FilterExpression=fe
