@@ -4,6 +4,8 @@
 
 ### Edit deployment
 ``kubectl edit deployment.v1.apps/ned``
+* Check update status:
+``kubectl rollout status deployment.v1.apps/nginx-deployment``
 
 ## Troubleshoot
 
