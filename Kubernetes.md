@@ -10,7 +10,7 @@
 
 ## Pods
 ### Update pod image
-``kubectl rolling-update DEPLOY_NAME --image=IMAGE:TAG``
+``kubectl rolling-update POD_NAME [--container CONTAINER_NAME] --image=IMAGE:TAG``
 
 ## Troubleshoot
 
