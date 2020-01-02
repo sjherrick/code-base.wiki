@@ -8,7 +8,8 @@
 
 ``kubectl rollout status deployment.v1.apps/nginx-deployment``
 
-### Update deployment image
+## Pods
+### Update pod image
 ``kubectl rolling-update DEPLOY_NAME --image=IMAGE:TAG``
 
 ## Troubleshoot
