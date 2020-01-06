@@ -111,10 +111,10 @@ response = table.put_item(
 * Use ReturnValues param 'ALL_OLD' to have function return deleted item. (Will be in 'Attributes' key of returned object)
 ```
 response = table.delete_item(
-            Key={
-                'id': id,
-                'sortkey': sortkey
-            },
-            ReturnValues='ALL_OLD'
-        )
+    Key={
+        'id': id,
+        'sortkey': sortkey
+    },
+    ReturnValues='ALL_OLD'
+)
 ```
