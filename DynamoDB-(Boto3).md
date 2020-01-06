@@ -1,5 +1,5 @@
 # DynamoDB Local
-
+[Boto3 DynamoDB Docs](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/dynamodb.html)
 ## Create DynamoDB
 * Create local DynamoDB instance for dev environment
 * [Setting Up DynamoDB Local](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html)
@@ -97,7 +97,6 @@ table = dynamodb.create_table(
     }
 )
 ```
-
 ### Create Item
 ```
 response = table.put_item(
@@ -105,4 +104,17 @@ response = table.put_item(
         stuff
     }
 )
+```
+
+## Delete
+* If using composite key, must supply both hash and range key
+* Use ReturnValues param 'ALL_OLD' to have function return deleted item. (Will be in 'Attributes' key of returned object)
+```
+response = table.delete_item(
+            Key={
+                'id': id,
+                'sortkey': sortkey
+            },
+            ReturnValues='ALL_OLD'
+        )
 ```
