@@ -10,6 +10,7 @@
 
 ## Boto3
 * [DynamoDB](https://github.com/sjherrick/code-base/wiki/DynamoDB-(Boto3))
+* [S3](https://github.com/sjherrick/code-base/wiki/S3-(Boto3))
 
 ## Logging
 * [Logging](https://github.com/sjherrick/code-base/wiki/Logging)
