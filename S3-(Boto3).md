@@ -9,3 +9,6 @@ data = obj['Body'].read()
 book = xlrd.open_workbook(file_contents=data)
 sheet = book.sheet_by_name('Sheet1')
 ```
+
+## Upload File to S3
+``response = s3.upload_file(TEXTBASE_PATH, BUCKET, KEY)``
