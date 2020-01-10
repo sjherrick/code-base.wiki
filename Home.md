@@ -17,6 +17,9 @@
 * [Kubernetes](https://github.com/sjherrick/code-base/wiki/Kubernetes)
 * [Helm](https://github.com/sjherrick/code-base/wiki/Helm)
 
+## Misc
+* [Cisco IOS](https://github.com/sjherrick/code-base/wiki/Cisco-IOS)
+
 ## Reference Docs
 * [Todo](https://github.com/sjherrick/code-base/wiki/Todo)
 * [References](https://github.com/sjherrick/code-base/wiki/References)
