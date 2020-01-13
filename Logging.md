@@ -15,6 +15,17 @@ logger.info('hello')
 Result:
 ```__main__ - INFO - Info: hello```
 
+## Stream Handler
+* To prevent from reformatting Flask built-in debugger. Use with all Flask apps
+```
+logger = logging.getLogger(__name__)
+ch = logging.StreamHandler(stream=sys.stdout)
+formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+ch.setFormatter(formatter)
+logger.addHandler(ch)
+logger.setLevel(logging.INFO)
+```
+
 ## Docs
 Python Doc: https://docs.python.org/3/howto/logging.html
 
