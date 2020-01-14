@@ -1,5 +1,13 @@
 # Git
 
+## Undo Changes
+* Discarding local changes (permanently) to a file:
+
+``git checkout -- <file>``
+* Discard all local changes to all files permanently:
+
+``git reset --hard``
+
 ## Merge branch with master
 * Switch to master and merge
 ```
