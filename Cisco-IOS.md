@@ -5,10 +5,12 @@
 ### Read
 ``more bootflash:<filename>``
 ### Write
-```#tclsh
-(tcl)#puts [open bootflash:<filename.txt> w+] {
+```
+Router#tclsh
+Router(tcl)#puts [open bootflash:<filename.txt> w+] {
 +>!
 +>This is a test comment
 +>!
 +>}
-(tcl)#tclquit```
+Router(tcl)#tclquit
+```
