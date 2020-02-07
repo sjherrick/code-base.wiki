@@ -1,3 +1,4 @@
 # Windows
 
-## [Powershell](https://github.com/sjherrick/code-base/wiki/Powershell)
+## CLI
+* [Powershell](https://github.com/sjherrick/code-base/wiki/Powershell)
