@@ -16,6 +16,10 @@
 
 ``kubectl set image deployment/nginx-deployment nginx=nginx:1.9.1``
 
+## Secrets
+
+### Copy secret to another namespace
+``kubectl get secret gitlab-registry --namespace=revsys-com --export -o yaml | kubectl apply --namespace=devspectrum-dev -f -``
 ## Troubleshoot
 
 ### Access bash shell of pod
