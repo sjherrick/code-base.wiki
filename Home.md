@@ -18,6 +18,7 @@
 
 ## Misc
 * [Cisco IOS](https://github.com/sjherrick/code-base/wiki/Cisco-IOS)
+* [NSO](https://github.com/sjherrick/code-base/wiki/NSO)
 
 ## Reference Docs
 * [Todo](https://github.com/sjherrick/code-base/wiki/Todo)
