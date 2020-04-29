@@ -21,4 +21,4 @@ class FilterTest(logging.Filter):
 accesslog = '-'
 logger_class = CustomGunicornLogger
 ```
-* add "--logger-class", "<filename>.CustomGunicornLogger" argument to the gunicorn command in the dockerfile
+* add "--logger-class", "\<filename\>.CustomGunicornLogger" argument to the gunicorn command in the dockerfile
