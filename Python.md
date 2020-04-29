@@ -2,6 +2,7 @@
 
 ## Web Modules
 * [Flask](https://github.com/sjherrick/code-base/wiki/Flask)
+* [Gunicorn](https://github.com/sjherrick/code-base/wiki/Gunicorn)
 * [Requests](https://github.com/sjherrick/code-base/wiki/Requests)
 
 ## Network Modules
