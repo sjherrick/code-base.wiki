@@ -11,9 +11,6 @@
 ## Pods
 ### Update pod image
 ``kubectl set image deployment/<DEPLOY-NAME> <CONTAINER-NAME>=IMAGE:TAG``
-
-#### Example
-
 ``kubectl set image deployment/nginx-deployment nginx=nginx:1.9.1``
 
 ### Get All Pods on a Node
