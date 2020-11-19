@@ -21,6 +21,9 @@
 * [Jinja2](https://github.com/sjherrick/code-base/wiki/Jinja2)
 * [TextFSM](https://github.com/sjherrick/code-base/wiki/TextFSM)
 
+## Excel Manip
+* [CSV](https://github.sjherrick/code-base/wiki/CSV)
+
 ## Time/Timing
 
 * [Datetime](https://github.com/sjherrick/code-base/wiki/Datetime)
