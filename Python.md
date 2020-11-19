@@ -22,7 +22,7 @@
 * [TextFSM](https://github.com/sjherrick/code-base/wiki/TextFSM)
 
 ## Excel Manip
-* [CSV](https://github.sjherrick/code-base/wiki/CSV)
+* [CSV](https://github.com/sjherrick/code-base/wiki/CSV)
 
 ## Time/Timing
 
