@@ -21,6 +21,10 @@
 
 ### Copy secret to another namespace
 ``kubectl get secret gitlab-registry --namespace=revsys-com --export -o yaml | kubectl apply --namespace=devspectrum-dev -f -``
+
+### Create Docker registry secret
+``kubectl create secret docker-registry regcred --docker-username=<username>--docker-password=<password> --docker-email=<email>``
+
 ## Troubleshoot
 
 ### Access bash shell of pod
