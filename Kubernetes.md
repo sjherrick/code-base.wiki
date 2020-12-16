@@ -1,5 +1,5 @@
 # Kubernetes (v1.14)
-
+https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 ## Deployments
 
 ### Edit deployment
