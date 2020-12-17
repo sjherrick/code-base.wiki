@@ -7,5 +7,5 @@ with open('output.csv', 'w', newline='') as csvfile:
     writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
     writer.writeheader()
     for row in example_list:
-        write_csv.writerow(row)
+        writer.writerow(row)
 ```
