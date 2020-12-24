@@ -8,7 +8,7 @@
 
 ## Systems
 * [AWS](https://github.com/sjherrick/code-base/wiki/AWS)
-* Linux
+* [Linux](https://github.com/sjherrick/code-base/wiki/Linux)
 * [Windows](https://github.com/sjherrick/code-base/wiki/Windows)
 
 ## DevOps
