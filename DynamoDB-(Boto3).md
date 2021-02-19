@@ -118,3 +118,27 @@ response = table.delete_item(
     ReturnValues='ALL_OLD'
 )
 ```
+
+## Update
+
+### Update Nested Attribute
+```
+{
+ 'id': 'test'
+ 'Spam': {
+  'Eggs': {'hello: 'hello'}
+ }
+}
+```
+```
+r = table.update_item(Key={'id': 'test'},
+ UpdateExpression='SET #spa.#egg = :val',
+ ExpressionAttributeNames={
+  '#spa': 'Spam',
+  '#egg': 'Eggs'
+ },
+ ExpressionAttributeValues={
+  ':val': {'hello': 'goodbye'}
+ }
+)
+```
