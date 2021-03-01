@@ -3,7 +3,7 @@
 ## Languages
 
 * [Python](https://github.com/sjherrick/code-base/wiki/Python)
-* Javascript
+* [Javascript](https://github.com/sjherrick/code-base/wiki/Javascript)
 * [Go](https://github.com/sjherrick/code-base/wiki/Go)
 
 ## Systems
