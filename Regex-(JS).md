@@ -5,8 +5,7 @@
 > x = 'Spam Eggs'
 > reg =/(\w+)\s+Eggs/
 >
-// Match object
-> x.match(reg)
+> x.match(reg)                   // Match object
 [
   'Spam Eggs',
   'Spam',
@@ -14,10 +13,8 @@
   input: 'Spam Eggs',
   groups: undefined
 ]
-// Whole string if match
-> x.match(reg)[0]
+> x.match(reg)[0]                // Whole string if match
 'Spam Eggs'
-// Match value within first ()
-> x.match(reg)[1]
+> x.match(reg)[1]                // Match value within first ()
 'Spam'
 ```
