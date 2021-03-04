@@ -51,15 +51,19 @@ const menu = {
     const mains = this.getRandomDishFromCourse('mains');
     const desserts = this.getRandomDishFromCourse('desserts');
     const totalPrice = appetizers.price + mains.price + desserts.price;
+
     return `Your meal is ${appetizers.name}, ${mains.name}, and ${desserts.name}. The price is $${totalPrice}.`;
   }
 }
+
 menu.addDishToCourse('appetizers', 'tuna tartare', 8.50);
 menu.addDishToCourse('appetizers', 'escargot', 17);
 menu.addDishToCourse('appetizers', 'dynamite roll', 22);
+
 menu.addDishToCourse('mains', 'filet mignon', 38.50);
 menu.addDishToCourse('mains', 'lobster', 33);
 menu.addDishToCourse('mains', 'brick chicken', 24);
+
 menu.addDishToCourse('desserts', 'peanut butter pie', 8);
 menu.addDishToCourse('desserts', 'bundt cake', 10.50);
 menu.addDishToCourse('desserts', 'ice cream', 4);
