@@ -28,3 +28,7 @@
 
 * [Datetime](https://github.com/sjherrick/code-base/wiki/Datetime)
 * [Timing](https://github.com/sjherrick/code-base/wiki/Python-Timing)
+
+## Misc
+
+* [Decorators](https://github.com/sjherick/code-base/wiki/Decorators)
