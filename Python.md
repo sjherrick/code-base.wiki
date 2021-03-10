@@ -4,6 +4,7 @@
 * [Flask](https://github.com/sjherrick/code-base/wiki/Flask)
 * [Gunicorn](https://github.com/sjherrick/code-base/wiki/Gunicorn)
 * [Requests](https://github.com/sjherrick/code-base/wiki/Requests)
+* [urllib/urllib3](https://github.com/sjherrick/code-base/wiki/urllib)
 
 ## Networking
 * [Netdev (asyncio)](https://github.com/sjherrick/code-base/wiki/Netdev)
