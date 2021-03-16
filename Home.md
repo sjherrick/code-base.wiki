@@ -5,6 +5,7 @@
 * [Python](https://github.com/sjherrick/code-base/wiki/Python)
 * [Javascript](https://github.com/sjherrick/code-base/wiki/Javascript)
 * [Go](https://github.com/sjherrick/code-base/wiki/Go)
+* [TS/React](https://github.com/sjherrick/code-base/wiki/TypeScript)
 
 ## Systems
 * [AWS](https://github.com/sjherrick/code-base/wiki/AWS)
