@@ -27,6 +27,9 @@ https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 
 ## Troubleshoot
 
+### Create debug pod
+``kubectl run -i --tty --rm debug --image=centos --restart=Never -- sh``
+
 ### Access bash shell of pod
 ``kubectl exec -it <pod-name> [--container <container-name>] -- /bin/bash``
 
