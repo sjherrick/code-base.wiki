@@ -26,6 +26,16 @@ logger.addHandler(ch)
 logger.setLevel(logging.INFO)
 ```
 
+## File Handler
+```
+log = logging.getLogger(__name__)
+log.setLevel(logging.DEBUG)
+fh = logging.FileHandler(LOG_FILE_PATH, 'a')
+fh_formatter = logging.Formatter('%(asctime)s %(levelname)-2s %(lineno)d:%(funcName)s %(message)s', datefmt='%Y-%m-%d %H:%M:%S')
+fh.setFormatter(fh_formatter)
+log.addHandler(fh)
+```
+
 ## Docs
 Python Doc: https://docs.python.org/3/howto/logging.html
 
