@@ -20,7 +20,7 @@ https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 ## Secrets
 
 ### Copy secret to another namespace
-``kubectl get secret gitlab-registry --namespace=revsys-com --export -o yaml | kubectl apply --namespace=devspectrum-dev -f -``
+``kubectl get secret my-tlssecret --namespace=nginx-ns -o yaml | sed 's/namespace: .*/namespace: default/' | kubectl apply -f -``
 
 ### Create Docker registry secret
 ``kubectl create secret docker-registry regcred --docker-username=<username>--docker-password=<password> --docker-email=<email>``
